@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./dashboard.js" defer></script>
+</head>
+
+<body class="dashboard-body">
+
+  <nav class="top-nav">
+    <div class="nav-container">
+      <h1 id="logo" class="logo"></h1>
+      <button class="btn btn-outline" id="btnLogout">Sign Out</button>
+    </div>
+  </nav>
+
+  <main class="dashboard-container fade-in">
+
+    <section class="card profile-card">
+      <div class="card-header">
+        <h2>Student Profile</h2>
+        <p>Update personal information</p>
+      </div>
+      <form id="profileForm" class="dashboard-form">
+        <div class="form-grid">
+          <div class="input-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Student's full name">
+          </div>
+          <div class="input-group">
+            <label for="studentClass">Class / Grade</label>
+            <input type="text" id="studentClass" name="studentClass" placeholder="e.g. 10th Grade">
+          </div>
+          <div class="input-group full-width">
+            <label for="studentPhone">Phone Number</label>
+            <input type="tel" id="studentPhone" name="studentPhone" placeholder="Contact number">
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary" id="btnUpdateProfile">Save Changes</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card assignments-card">
+      <div class="card-header flex-header">
+        <div>
+          <h2>Assignments</h2>
+          <p>Manage student tasks</p>
+        </div>
+        <button id="btnAddAssignment" class="btn btn-primary">+ New Task</button>
+      </div>
+
+      <div class="assignments-wrapper">
+        <ul id="assignmentsList" class="assignments-list"></ul>
+      </div>
+    </section>
+
+    <section class="card students-list-card full-width-card">
+      <div class="card-header">
+        <h2>Registered Students</h2>
+        <p>All students currently in the system</p>
+      </div>
+      <div class="assignments-wrapper">
+        <ul id="studentsList" class="assignments-list">
+          <li class="assignment-item">
+            <p style="color: var(--text-muted); font-style: italic;">No students added yet...</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+  <div id="assignmentModal" class="modal-overlay">
+    <div class="modal-content card">
+      <div class="card-header">
+        <h2>Add New Assignment</h2>
+        <p>Fill in the task details for the students</p>
+      </div>
+      <form id="assignmentForm" class="dashboard-form">
+        <div class="input-group">
+          <label for="taskTitle">Task Title</label>
+          <input type="text" id="taskTitle" placeholder="e.g. History Quiz">
+        </div>
+        <div class="input-group">
+          <label for="taskDesc">Description</label>
+          <textarea id="taskDesc" rows="3" placeholder="Describe the task..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-outline" id="btnCancelModal">Cancel</button>
+          <button type="button" class="btn btn-primary" id="btnSaveAssignment">Create Task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

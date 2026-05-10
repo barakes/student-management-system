@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Portal - Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./index.js" defer></script>
+</head>
+
+<body class="login-body">
+  <div class="login-wrapper">
+    <div class="login-card fade-in">
+      <div class="login-header">
+        <h2>Welcome Back</h2>
+        <p>Please enter your credentials to continue.</p>
+      </div>
+      <form id="loginForm" class="login-form">
+        <div class="input-group">
+          <label for="teacherName">Full Name</label>
+          <input type="text" id="teacherName" name="teacherName" placeholder="e.g. John Doe">
+        </div>
+        <div class="input-group">
+          <label for="teacherId">ID Number</label>
+          <input type="text" id="teacherId" name="teacherId" placeholder="Enter your 9-digit ID">
+        </div>
+        <button type="button" class="btn btn-primary btn-block" id="btnLogin">Sign In</button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

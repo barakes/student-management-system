@@ -1,0 +1,1 @@
+To run the project, open index.html. Authorized teachers: Barak Shwam (200567485) or Gilad Shwam (200567486).
